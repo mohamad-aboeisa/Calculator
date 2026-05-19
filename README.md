@@ -1,4 +1,4 @@
-"# Calculator App
+# Calculator App
 
 A responsive Calculator application built using **HTML**, **CSS**, and **JavaScript**. This project was created to practice JavaScript logic, DOM manipulation, and responsive UI design while building a fully functional calculator capable of handling basic arithmetic operations.
 
@@ -20,8 +20,8 @@ The project focuses on creating a clean user interface, interactive button funct
 
 ## Live Demo
 
-🔗 [Live Demo](#)
+🔗 [Live Demo](https://mohamad-aboeisa.github.io/Calculator)
 
 ## LinkedIn
 
-🔗 [Mohamad Osama Aboeisa](https://www.linkedin.com/in/mohamad-osama-aboeisa)"
+🔗 [Mohamad Osama](https://www.linkedin.com/in/mohamad-osama-aboeisa)
